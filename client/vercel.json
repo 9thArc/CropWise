@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/mandi/:path*",
+      "destination": "https://beejrakshak.onrender.com/mandi/:path*"
+    },
+    {
+      "source": "/tts-api",
+      "destination": "https://beejrakshak.onrender.com/tts/speak"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
